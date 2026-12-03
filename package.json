@@ -1,0 +1,40 @@
+{
+  "name": "ti84-stats-steps",
+  "version": "1.0.0",
+  "description": "Zero-dependency TI-84 style statistics: normalcdf, invNorm (LEFT/RIGHT/CENTER), binompdf, binomcdf, ZInterval and TInterval with step-by-step explanations and TI-84 Plus keystrokes.",
+  "license": "MIT",
+  "homepage": "https://mathaigpt.com/calculators/normalcdf-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaso81/ti84-stats-steps.git"
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.cjs"
+  },
+  "keywords": [
+    "math",
+    "statistics",
+    "ti-84",
+    "normalcdf",
+    "invnorm",
+    "binompdf",
+    "binomcdf",
+    "confidence-interval",
+    "normal-distribution",
+    "student-t",
+    "step-by-step",
+    "education",
+    "mathaigpt"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

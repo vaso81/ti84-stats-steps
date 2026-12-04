@@ -23,8 +23,17 @@ Zero-dependency **TI-84 style statistics distributions** for Node.js, TypeScript
 
 ## Installation
 
+This package is not published to the npm registry. Install it directly from GitHub:
+
 ```bash
-npm install ti84-stats-steps
+npm install github:vaso81/ti84-stats-steps
+```
+
+Or clone the repository:
+
+```bash
+git clone https://github.com/vaso81/ti84-stats-steps.git
+cd ti84-stats-steps
 ```
 
 ---
